@@ -24,7 +24,8 @@ Write captions that earn the two signals Instagram actually ranks on: **sends/sh
 - **Caption formulas** - [references/caption-formulas.md](./references/caption-formulas.md): hook formulas by intent, the brand caption skeleton, CTA patterns, and a hook-variant table template.
 - **Hashtag system** - [references/hashtag-system.md](./references/hashtag-system.md): the 5-tag rule, tiered sets per pillar, rotation ledger, banned/generic tags, pre-publish page check.
 - **Caption kits** - [references/caption-kits.md](./references/caption-kits.md): 8 ready-to-adapt kits for upcoming videos (hooks, captions, pinned comments, alt text, tag sets).
-- **Linter** - [scripts/caption_lint.py](./scripts/caption_lint.py): deterministic checks (length, fold, tag count/dupes/bait tags, CTA keyword, handle, markdown artifacts, emoji noise).
+- **Anti-bait & CTA bank** - [references/viral-captions-and-ctas/](./references/viral-captions-and-ctas/SKILL.md) (including [bait-check.md](./references/viral-captions-and-ctas/assets/bait-check.md), [ctas-that-work.md](./references/viral-captions-and-ctas/references/ctas-that-work.md)) and [references/ig-caption.md](./references/ig-caption.md).
+- **Linters (`scripts/`):** [caption_lint.py](./scripts/caption_lint.py) (strict pack & tag checks) and [caption.py](./scripts/caption.py) (live `125`-char feed-fold visualizer & single-ask auditor).
 
 ## Workflow
 
@@ -34,24 +35,33 @@ Collect: topic, style ID (from `MASTER-VIDEO-STYLES.md`), on-screen terms, end-c
 ### 2. Pick the hook intent
 Choose one primary intent from [caption-formulas.md](./references/caption-formulas.md): **misconception**, **hidden mechanism**, **stakes/danger**, **contrast**, or **command**. Write 3 hook variants for the first line; every one must be <= 125 characters and contain the primary keyword.
 
-### 3. Write the full caption
-Use the brand skeleton:
-1. Hook line (+ emoji at most one).
-2. One-sentence stakes.
-3. Mechanism body (3-6 short lines, exact tool/command names spelled out).
-4. Numbered 3-line saveable rule.
-5. `Comment "<KEYWORD>" and follow @thelinux.dev` + what the DM delivers.
-6. 3-5 hashtags on the last line.
+### 3. Pick the Caption Track & Write the Full Caption
+Never force every Reel into one rigid template — pick the right track for the video goal:
+
+- **Track A · Learning Series Style** *(deep-dives, OS/compiler fundamentals, visual explainers)*:
+  1. Hook line (`<= 125` chars, `<= 12` words).
+  2. One-sentence mechanism preview inside the fold.
+  3. Structured **3–4 numbered Save points** (`1. / 2. / 3.`) teaching the concept cleanly.
+  4. Send trigger + `Follow @handle & Comment "<KEYWORD>"` when delivering a study pack/PDF/sandbox link via DM.
+  5. `3–5` targeted hashtags.
+- **Track B · Viral Discovery / Tool Launch Style** *(open-source apps, IDM/Chrome replacements, quick fixes, trending dev tools)*:
+  - **Do NOT write a numbered school syllabus (`Save the 5-point breakdown: 1... 5...`)!** Write for fast scrolling & DM shares:
+  1. Crisp Hook line (`<= 90` chars, pain or contrast).
+  2. 1–2 punchy human sentences framing the real everyday problem vs what this tool does (`no ads, no paywall`).
+  3. Tight **`->` scannable arrow hits** (`3–4` short fragments, 10–14 words max each — never paragraph bullets).
+  4. Any quick real-world honesty note in 1 casual line (`Heads up: ...`).
+  5. Open URLs directly (Official Site + GitHub) or short action CTA + genuine 1-line debate/share question (`"Send to someone still..."` + `"A, B, or C?"`).
+  6. `3–5` crisp hashtags.
 
 ### 4. Assemble the rest of the pack
 Pinned comment, alt text (real description with topic keywords), 3 Topics, and the 5-tag set from [hashtag-system.md](./references/hashtag-system.md). For a new video, start from the closest kit in [caption-kits.md](./references/caption-kits.md).
 
 ### 5. Lint before publishing
-Save the caption to a temp text file and run:
+Save the caption to a temp text file and run both linters (plus `ig-human/detect.py`):
 
 ```bash
-python .agents/skills/instagram-viral-captions/scripts/caption_lint.py caption.txt --keyword BYTES --term gcc --term "C compilation"
-python .../caption_lint.py caption.txt --json --strict
+python scripts/caption_lint.py caption.txt --keyword BYTES --term gcc --term "C compilation" --strict
+python scripts/caption.py caption.txt --keywords "gcc,C compilation"
 ```
 
 Fix every error. Treat warnings as decisions to justify, not noise. Never write code directives like `#include` in a caption - Instagram turns them into hashtags and they count toward the 5-tag total ("include directive" instead).

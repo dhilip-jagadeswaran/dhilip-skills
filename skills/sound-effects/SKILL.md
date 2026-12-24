@@ -78,7 +78,8 @@ The cue types map to library categories (`category_map` in the manifest):
 | hover_or_small_ui | tick | very quiet (`ui-blip` and `click` are alternatives) |
 | bed | ambience | under everything, optional |
 
-Use one sound per cue. Vary takes within a category so repeats don't sound robotic.
+- **Never repeat the same sound mix across consecutive videos:** Vary both the music mood/track (from `MUSIC.md` or distinct bed) and the SFX take selection (`sfx/manifest.json` has 110+ CC0 takes across 13 categories — rotate Freesound `fs-*` vs `kenney-*` takes per project) and log the Audio Profile alongside the Visual Style so consecutive videos never sound identical.
+- Use one sound per cue. Vary takes within a category so repeats don't sound robotic.
 
 ## 3. Beat grid, and check it
 Run `librosa.beat.beat_track`. **librosa sometimes locks onto the off-beat.** Low-pass the music below 120 Hz, plot it against the beat lines for the first 4 bars, and compare where the kicks land. If the kicks don't sit on the lines, shift the whole grid by the median offset and plot again. Show the user `beatgrid.png`.

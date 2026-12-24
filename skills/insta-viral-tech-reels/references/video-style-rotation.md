@@ -19,6 +19,7 @@ carousels). See project rotation history in [MASTER-VIDEO-STYLES.md](file:///c:/
 - **S8 (Custom · Split / Motion):** `❌ Wrong Way vs ✅ Right Way` split, Benchmark Speed Race, or editorial motion (`hyperframes` / `style-sampling`)
 - **S9 (`#E879F9/#22D3EE` Fuchsia/Cyan · `#08050F`):** Byte Conveyor Pipeline (one artifact changing containers row-by-row, 3D isometric chip, byte flight, live CPU registers/workbench)
 - **S10 (`#D4FF00/#FF2E54` Volt Lime/Signal Crimson · `#09090B` Matte Carbon, `Franklin Gothic Heavy` + `Cascadia Mono`, zero grid):** Cinema Hardware Teardown (real studio hardware/UI PNG cutouts, continuous 3D camera orbit, deterministic depth particles, laser wipe sweep, cue-locked CC0 SFX `-19.5 dB` RMS ducking) — full blueprint in [s10-cinema-hardware-teardown.md](./s10-cinema-hardware-teardown.md)
+- **S11 (`#6366F1/#06B6D4/#10B981` Spectral Prism + `#2563EB` Cobalt / `#FF3B5C` Crimson spotlights · `#060710` Deep Obsidian, zero HUD header/caption capsule):** Spectral Prism Showcase & Full-Width UI Spotlight (top step progress track, wide `1000×880` live app capture viewport, optical dispersion art, floating white contrast check cards, borderless kinetic cobalt word-pop captions) — ideal for tool launches & software alternatives.
 
 ## Top 5 Proven Faceless Video Archetypes (2025–2026)
 1. **`15–30s` Prod Bug Paradox *(DM-Share + Loop Engine)*:** Contradiction on Frame 0 (`df -h: 40GB Free` vs red `100% FULL` gauge) → root cause → CLI fix → seamless loop back to Frame 0.

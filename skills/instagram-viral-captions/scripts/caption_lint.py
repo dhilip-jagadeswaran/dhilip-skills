@@ -110,6 +110,7 @@ def lint_caption(
     max_hashtags: int = DEFAULT_MAX_HASHTAGS,
     min_hashtags: int = DEFAULT_MIN_HASHTAGS,
     fold: int = DEFAULT_FOLD,
+    style: str = "learning-series",
     strict: bool = False,
 ) -> dict:
     """Lint a caption and return a structured report."""
@@ -257,7 +258,7 @@ def lint_caption(
                     f"CTA keyword \"{kw}\" repeats more than 5 times; keep the ask visible but not spammy.",
                 )
             )
-    else:
+    elif style == "learning-series":
         if "comment" in lower and not re.search(r"comment\s+[\"'\u201c\u201d']?[A-Z0-9_-]{3,}", text, re.I):
             warnings.append(
                 (
@@ -372,12 +373,19 @@ def lint_caption(
         )
 
     # -- Structure: scannability ---------------------------------------------
-    bullet_lines = [ln for ln in lines if re.match(r"^\s*(?:[\u2192\u2022\-\*\d]+[\.\)]?|\(?\d+\))\s+", ln)]
-    if len(lines) >= 4 and len(bullet_lines) < 3:
+    bullet_lines = [ln for ln in lines if re.match(r"^\s*(?:->|[\u2192\u2022\-\*\d]+[\.\)]?|\(?\d+\))\s+", ln)]
+    if style == "learning-series" and len(lines) >= 4 and len(bullet_lines) < 3:
         warnings.append(
             (
                 "MISSING_TAKEAWAYS",
                 "No numbered/bulleted takeaways found; the brand skeleton includes a 3-line saveable rule.",
+            )
+        )
+    elif style == "viral-tool" and len(text) > 1300:
+        warnings.append(
+            (
+                "VIRAL_TOO_WORDY",
+                "Viral tool captions should stay tight and scannable (<= 1,300 chars).",
             )
         )
 
@@ -497,6 +505,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--max-hashtags", type=int, default=DEFAULT_MAX_HASHTAGS, help=f"Policy hashtag ceiling (default {DEFAULT_MAX_HASHTAGS}).")
     p.add_argument("--min-hashtags", type=int, default=DEFAULT_MIN_HASHTAGS, help=f"Policy hashtag floor (default {DEFAULT_MIN_HASHTAGS}).")
     p.add_argument("--fold", type=int, default=DEFAULT_FOLD, help=f"Visible characters before '... more' (default {DEFAULT_FOLD}).")
+    p.add_argument("--style", choices=("learning-series", "viral-tool"), default="learning-series", help="Caption track: numbered learning notes vs punchy viral tool launch.")
     p.add_argument("--json", action="store_true", help="Print the report as JSON.")
     p.add_argument("--strict", action="store_true", help="Treat warnings as failures.")
     p.add_argument("--selftest", action="store_true", help="Run built-in assertions and exit.")
@@ -532,6 +541,7 @@ def main(argv: list[str] | None = None) -> int:
         max_hashtags=args.max_hashtags,
         min_hashtags=args.min_hashtags,
         fold=args.fold,
+        style=args.style,
         strict=args.strict,
     )
 

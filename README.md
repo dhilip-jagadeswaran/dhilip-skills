@@ -35,24 +35,41 @@ List what is in the repo without installing:
 npx skills add dhilip-jagadeswaran/dhilip-skills --list
 ```
 
-## Catalog (59 Skills)
+## Catalog (73 Skills)
 
 ### Instagram Reels, Virality & Content Strategy (`@thelinux.dev`)
 
-- `insta-viral-tech-reels` — end-to-end playbook for high-retention 9:16 tech Reels, BT.709 delivery, -14.0 LUFS mixing, and `S1–S10` styles (including `s10-cinema-hardware-teardown`)
-- `faceless-tech-reels` — playbook for faceless Instagram tech explainers, hooks, saves, and pacing
-- `reel-hook-lab` — hook formulas, Trial-Reels A/B protocol, and `hook_lint.py` scorer
-- `instagram-viral-captions` — save/DM-optimised IG captions, hashtags, pinned comments, and strict `caption_lint.py`
+- `insta-viral-tech-reels` — end-to-end playbook for high-retention 9:16 tech Reels, BT.709 delivery, -14.0 LUFS mixing, `S1–S11` styles, and `20:9` mobile safe zones (includes merged `faceless-patterns`, `viral-instagram-reels`, and `viral-short-form` references)
+- `reel-hook-lab` — unified hooks & scripting hub combining Story Loop (`Stakes -> Big Question -> Head Fake -> Re-Hook` + Skip-Point audit), 6 Storytelling Levers, 3-Layer muted hooks, ESL international clarity, Trial-Reels A/B protocol, and `hook_lint.py` / `hookscore.py` / `beats.py`
+- `instagram-viral-captions` — Track A/B IG captions, hashtags (`<= 5`), pinned comments, anti-bait checks (`viral-captions-and-ctas`), and strict `caption_lint.py` / `caption.py` linters
 - `cover-design` — grid-crop-safe (`1:1` center) Reel covers and A/B cover variants
 - `tts-pronunciation` — speak/show caption sync split + technical CLI pronunciation lexicon
 - `tech-fact-check` — primary-source command, claim, version, and date verification
 - `series-architect` — multi-part Reel arcs, CTA chains, finale recaps, and kill rules
-- `carousel-companion` — turn Reels into save-optimised 4:5 multi-slide Instagram carousels
+- `carousel-companion` — `1080×1350` (`4:5`) educational & narrative carousels with swipe-momentum loops and IG/LinkedIn deltas
 - `trend-radar` — weekly trend scan with relevance/fit scoring
-- `reel-analytics-loop` — Reel KPI logging (`reel_log.py`) and 24h/72h weekly review loop
+- `reel-analytics-loop` — Reel KPI logging (`reel_log.py`), outlier post-mortems (`ig-audit`), zone-by-zone retention audits (`retention-audit`), and channel formula extraction (`channel-formula`)
 - `viral-tech-video-feels` — pacing, sensory feel, and retention dynamics for technical short-form video
 - `viral-tech-video-styles` — repeatable visual styles and color/motion templates for viral tech Reels
-- `tech-booster-research` — deep technical research workflow for explainer scripts and comparisons
+- `tech-booster-research` — niche outlier mining (`swipe.py`), content pillars/matrices (`viral-short-form-ideas`), and technical booster idea research
+- `ig-human` — strip em dashes, AI slop words, and watermark characters with a 5-check detection panel
+- `ig-profile` — score an Instagram profile out of 100 and rewrite bio, name field, highlights, and pinned three
+- `ig-plan` — weekly Instagram posting calendar and engagement plan
+- `ig-story` — frame-by-frame Instagram Stories sequence and DM-driving stickers
+- `ig-comment` — write human, opinionated comments on other creators' posts and Reels
+- `ig-reply` — triage and draft replies to comments on your own Reels and posts
+- `ig-dm` — write keyword delivery, warm engagement, collab pitch, and follow-up DMs
+- `ig-repurpose` — turn one long asset into a week of Reels and carousels
+- `viral-tiktok-content` — TikTok FYP-shaped scripts, hooks, and completion-rate pacing
+- `viral-youtube-shorts` — YouTube Shorts retention hooks and Shorts-to-long-form routing
+
+### Storytelling, Long-Form & Conversion Copy
+
+- `long-form-youtube` — 6–25 min YouTube script structuring with open-loop chains and sag-point re-hooks
+- `titles-and-thumbnails` — coupled YouTube title + thumbnail pairing without clickbait
+- `email-hooks` — newsletter and outreach subject lines, preview text, and opening lines
+- `wireframe-writer` — narrative landing/sales page wireframe builder
+- `wireframe-reviewer` — structured landing/sales page critique across 5 conversion axes
 
 ### Motion Graphics, Explainers & 3D (`Canvas` / `SVG` / `Three.js`)
 

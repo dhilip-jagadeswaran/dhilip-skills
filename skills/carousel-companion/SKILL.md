@@ -1,73 +1,44 @@
 ---
 name: carousel-companion
 description: >-
-  Turns a Reel's content into a save-optimised Instagram carousel (1080x1350)
-  - slide copy, diagram notes, alt text and hashtags. Use when a Reel performed
-  well and should become a carousel, when carousels lead saves, or when the
-  user asks for a carousel version of a video, a 10-slide cheatsheet, or a
-  series poster deck.
+  Turns a Reel, script, or structured topic into a save-optimised 1080x1350 (4:5)
+  Instagram or LinkedIn carousel — slide-by-slide narrative copy, swipe
+  momentum loops, visual diagram notes, alt text, and hashtags. Combines
+  @thelinux.dev Reel-to-carousel production with multi-slide narrative arcs.
 metadata:
-  version: "1.0"
+  version: "2.0"
+includes:
+  - references/**
 ---
 
 # Carousel Companion
 
-Reels buy reach; carousels buy saves. Carousels averaged 0.55% ER vs Reels 0.52% and lead saves at every size (98 vs 96 per post at 100K–1M; 9× saves vs single images). This skill converts a Reel into the companion carousel that captures the save audience.
+Reels buy reach; carousels buy saves and shares. Every slide has one job: make the thumb swipe to the next. This hub combines **@thelinux.dev `1080×1350` educational deck specs**, **Narrative Swipe-Momentum Mechanics** ([references/carousel-narratives.md](./references/carousel-narratives.md) & [patterns](./references/carousel-narratives-patterns.md)), and **standalone Carousel formatting** ([references/ig-carousel.md](./references/ig-carousel.md)).
 
-## Workflow
+## Slide Architecture (`7–10` Slides Sweet Spot)
 
-### 1. Pick the payload
-From a Reel (or its script), extract:
-- the hook (slide 1),
-- one idea per slide (mechanism, example, caveat),
-- the 3-line rule (second-to-last slide),
-- the CTA and keyword (last slide).
+| Slide | Role | Rules |
+|---|---|---|
+| **1. Hook Cover** | Stop the scroll (`<= 2s` skim) | `<= 8` word big claim + 1 clear focal visual + swipe cue (`Swipe ->`) |
+| **2. Stakes** | Make it personal & earn Swipe 3 | Show why the viewer loses time/reliability without this |
+| **3–N-2. Value Beats** | **One idea per slide** | End each slide on a mini open loop (`"...but there is a catch ->"`), claim -> why -> SVG diagram/code |
+| **N-1. Rule / Cheatsheet** | Reference card built for Saves | Clean copyable 3-line summary or runnable CLI snippet |
+| **N. Payoff + CTA** | Bookend Slide 1 + Single CTA | Echo opening phrase/number; pair Save + Send + `Follow @thelinux.dev` / `Comment "<KEYWORD>"` |
 
-Sweet spot: **7–10 slides**. Fewer than 5 = not worth the swipe; more than 10 = drop-off.
+- **List math:** `N` core items -> `N + 3` slides (Hook + Stakes + Items + Bookend CTA). Split crowded slides rather than squeezing two ideas onto one card.
+- **Standalone Slide 2 & 3 rule:** Instagram often re-serves carousels starting on Slide 2 or 3 after 24–48h, so make early body slides punchy on their own.
 
-### 2. Write the slides
-```
-Slide 1  HOOK      big claim + one visual, <= 8 words + subtitle
-Slide 2  WHY       what's at stake (the pain)
-Slide 3-N MECHANISM one idea per slide, one diagram or code block each
-Slide N-1 RULE      the numbered 3-line takeaway
-Slide N  CTA       Comment "<KEYWORD>" + Follow @thelinux.dev + what they get
-```
-Rules per slide:
-- <= 25 words of body text; headline <= 8 words.
-- One visual per slide - a diagram beats a paragraph.
-- Exact commands/paths allowed, but never split a path across slides.
-- Slide 1 must work as a standalone post in the feed.
-- Consistent background/palette from the Reel's style kit (S1–S9).
+## Design & Platform Constraints
 
-### 3. Design constraints (1080×1350, 4:5)
-- Keep text inside ~80 px margins; top 120 px and bottom 200 px are chrome-prone.
-- Body text >= 28 px at 1080 width; never rely on zoom.
-- Same fonts/palette as the Reel; one accent color per slide.
-- Number the slides subtly (1/8) - it invites swiping.
+- **Instagram (`1080×1350`, `4:5`):**
+  - Keep `>= 80px` horizontal safety margins (`920px` usable width; Slide 1 hero title + diagram + `Swipe ->` inside `y: 135–1215`, avoiding `top 120px` / `bottom 200px` chrome).
+  - Body text `>= 26–28px`, `<= 25–40` words per slide; keep commands/paths intact (never split across slides).
+  - Match the Reel's palette (`S1–S9`) cleanly; subtle `(1/8)` counter in top corner.
+- **LinkedIn Adaptation (when cross-posting):**
+  - Same core deck as PDF document post; tolerates `~20–30%` more text (1 short supporting example), peer-to-peer tone with minimal emoji, and Comment CTA instead of Save.
+- **Caption & Packaging:** Hand off deck caption to `instagram-viral-captions` (`<= 5` tags, `<= 125`-char fold hook expanding the compressed slide story) + per-slide descriptive Alt Text. Optional subtle native IG audio for Reels-tab eligibility.
 
-### 4. Package
-- Caption: hook + 3-line rule + CTA + <=5 hashtags (`instagram-viral-captions`).
-- Alt text per slide if the platform allows it (accessibility + classification); at minimum describe the deck.
-- Optional: add a licensed audio track - reported to make carousels eligible for the Reels feed; verify current behaviour before relying on it.
-
-### 5. Optional: series poster deck
-For a finished series: `Poster-00` master map + one card per part at 1080×1350, all with the same header/badge, so the profile grid reads as one set.
-
-## Output format
-```markdown
-## Carousel companion: <Reel title>
-- Slides: N | Size: 1080x1350 | Style: S#
-- Slide 1: <headline> / <sub> / <visual>
-- ...
-- Caption: <text>
-- Tags: #a #b #c
-```
-
-## Failure modes
-- Wall of text per slide.
-- Slide 1 weaker than the Reel's first frame - the carousel is only as good as its cover.
-- Duplicating the Reel word for word instead of re-cutting for reading.
-- 20 tags (5 max).
-- No CTA or no saved-value promise.
-- Inconsistent styling across slides - looks like a slideshow, not a deck.
+## Failure Modes
+- Wall of text or 2 competing concepts crammed onto one slide.
+- Weak Slide 1 or middle slide that closes a loop without opening momentum to the next card.
+- Mismatched styling or raw unstyled Markdown backticks across slides.

@@ -1,13 +1,25 @@
 ---
 name: tech-booster-research
-description: Research high-potential faceless tech Reels that can bring in comments, shares, and relevant followers. Use for viral websites, useful tools, practical hacks, quick demos, resource-led comment-to-DM ideas, or research for a short “booster” video between deeper tech lessons.
+description: >-
+  Researches high-potential faceless tech Reels, niche outlier winners
+  (swipe.py), content pillars/matrices, useful tools, and resource-led
+  comment-to-DM ideas that bring in sends, comments, and relevant followers.
+metadata:
+  version: "2.0"
+includes:
+  - references/**
+  - scripts/**
 ---
 
 # Tech Booster Research
 
 Research timely, useful short-video ideas for a faceless technology channel. The goal is to find ideas people may watch, share, comment on, and follow for—then show the evidence and limits behind each idea. Treat “viral” as a result to measure, never a promise.
 
-This skill focuses on research and idea selection. Use the neighboring faceless-tech-reels skill for complete scripting, visual theme, storyboarding, and production; use reel analytics tools when the user supplies post Insights.
+This skill focuses on research, niche outlier benchmarking, and ideation. Use **insta-viral-tech-reels** (with **reel-hook-lab**) for scripting and rendering; use **reel-analytics-loop** when diagnosing published Insights.
+
+### Bundled Ideation & Outlier Tools
+- **`scripts/swipe.py` & [references/ig-viral.md](./references/ig-viral.md):** Rank collected niche Reels by outlier multiple over each account's own median (`swipe.py captured.tsv`), auto-classify hook formulas via `reel-hook-lab/scripts/hooks.json`, and build clean Markdown swipe files.
+- **Content Engine ([references/viral-short-form-ideas/](./references/viral-short-form-ideas/SKILL.md)):** Content pillars (`assets/pillar-worksheet.md`), Idea Matrix (`assets/content-matrix.md`), Comment/Reddit/Autocomplete mining (`references/mining.md`), and repurposing templates.
 
 ## Channel context
 

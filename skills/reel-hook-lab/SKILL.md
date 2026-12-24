@@ -1,91 +1,67 @@
 ---
 name: reel-hook-lab
 description: >-
-  Writes, scores and A/B-tests the first 3 seconds of Instagram Reels. Use when
-  the user needs hook variants, a stronger opening line or first frame, a hook
-  score before publishing, or a Trial-Reels test plan to compare hooks. Works
-  for faceless tech/Linux/developer explainers (@thelinux.dev) and any Reels
-  channel.
+  Writes, scores, audits, and A/B-tests short-form hooks and spoken scripts for
+  Instagram Reels (@thelinux.dev and international tech/dev audiences). Combines
+  3-second hook engineering, Story Loop cascading tension (Stakes, Big
+  Question, Head Fake, Re-Hook), the 6 Storytelling Levers, ESL international
+  clarity rules, and deterministic script/beat linters (hook_lint.py,
+  hookscore.py, beats.py).
 metadata:
-  version: "1.0"
+  version: "2.0"
 includes:
+  - references/**
   - scripts/**
 ---
 
 # Reel Hook Lab
 
-The first 3 seconds decide whether a viewer stays, and skip rate in that window is now a first-class Instagram metric. This skill writes hooks, scores them deterministically, and tests them on cold audiences with Trial Reels.
+First 3 seconds decide whether a viewer stays (`Skip Rate`), and cascading story loops decide whether they watch all the way through. This canonical hub combines **3-Layer Hook Engineering**, **Story Loop Script Arcs**, **The 6 Psychology Levers**, **Global ESL Clarity + Zero-Drift Sync**, and **Trial-Reels A/B testing**.
 
-## What this gives you
+## What This Hub Bundles
 
-- **Hook formulas** by intent (below) with examples from our niche.
-- **A scoring rubric** and a linter: [scripts/hook_lint.py](./scripts/hook_lint.py).
-- **A Trial Reels A/B protocol** that compares hooks fairly.
+- **Deterministic Scripts (`scripts/`):**
+  - [hook_lint.py](./scripts/hook_lint.py) — @thelinux.dev hook rubric (`>= 85/100`), payoff, keywords, clichés.
+  - [hookscore.py](./scripts/hookscore.py) & [hooks.json](./scripts/hooks.json) — 5 local cold-scroller checks (`>= 65/100`) & 26 hook formulas.
+  - [beats.py](./scripts/beats.py) — Timed WPM beat sheet checking `< 3.0s` hook window & `> 4.0s` stale beat flags.
+- **Merged Playbooks & Swipe Banks (`references/`):**
+  - [story-loop.md](./references/story-loop.md) & [story-loop-patterns.md](./references/story-loop-patterns.md) — 4-Step Story Loop + line-by-line `[WARMUP-FLUFF]`, `[LABEL-NOT-STAKE]`, `[DEAD-END-CLOSE]`, `[PREDICTABLE]` Skip-Point audit.
+  - [storytelling-levers.md](./references/storytelling-levers.md) & [storytelling-patterns.md](./references/storytelling-patterns.md) — 6 Levers (Curiosity gap, Emotional mirror, Conflict engine, Relatability + qualification, Pattern + surprise, Three-act) + bookend closers.
+  - [global-esl-clarity.md](./references/global-esl-clarity.md) — International/Tamil/Indian plain-English rules + exact pixels-to-voice `Zero Drift` sync.
+  - [viral-hooks/](./references/viral-hooks/SKILL.md) — 3-Layer Muted Hook (Visual + On-screen Text + Verbal), archetypes, and anti-patterns.
+  - [ig-reel.md](./references/ig-reel.md) — Beat sheet checklist & spoken-voice delivery checks.
+
+---
 
 ## Workflow
 
-### 1. Pin the payoff first
-Write one sentence: what the viewer will know or be able to do by the end. A hook that promises more than the video delivers causes drop-off exactly where ranking measures it. If the payoff is weak, fix the idea before the hook.
+### 1. Pin the Payoff & Story Loop First
+State one sentence for what the viewer understands or gains by the end. Never open with intros, logos, or playlist labels. Anchor the **Story Loop** ([story-loop.md](./references/story-loop.md)):
+1. **The Stakes (`0.0–3.0s`):** Who to root for, concrete cost/failure at risk, and clock/urgency (`70/100` initial tension).
+2. **The Big Question:** Open *one* sharp unresolved gap in Line 1 (`90/100` spike within `5–10s`).
+3. **The Head Fake:** True, tight expectation pivot (`A -> B`) that immediately opens a fresh question.
+4. **The Re-Hook:** Open beat `N+1` *before* closing beat `N` (zero dead zones) -> Bookend payoff CTA.
 
-### 2. Write 3 variants, one per intent
-Pick three different intents - never three rewordings of the same line:
+### 2. Draft 3 Distinct Hook Variants (3-Layer Mute-First)
+Pick 3 different intents (Misconception, Stakes, Hidden Mechanism, Contrast, Question, Command, Number, Open Loop — never 3 rewordings of one line). Align all 3 Frame-0 layers (`~85%` muted feed):
+- **Visual first frame (`0.0s`):** Live UI contrast, failure state, or motion readable with sound off.
+- **Compressed overlay (`3–7` words):** Sharpens the stake; complements rather than duplicates the voice.
+- **Spoken line (`5–10` words, `<= 3.5s`):** Leads with concrete nouns/numbers (`<= 12` words, `<= 125` chars).
 
-| Intent | Formula | Example |
-|---|---|---|
-| Misconception | "<belief> is wrong: <truth>." | "Your CPU has never seen a line of C." |
-| Stakes | "<innocent action> can <costly outcome>." | "One rm in /tmp can kill a running app." |
-| Hidden mechanism | "Everyone runs <cmd>. Nobody sees <N> steps." | "gcc is not one program. It's four." |
-| Contrast | "<A> vs <B>: the difference is <one word>." | "Threads vs processes: one address space." |
-| Question | "Why does <observable> happen when <trigger>?" | "Why is /proc/cpuinfo 0 bytes and full of text?" |
-| Command | "`<cmd>` explained line by line." | "`ls -li` explained: the number nobody reads." |
-| Number | "<N> <things> that <surprise>." | "3 folders that use 0 bytes on disk." |
-| Open loop | "Wait for the last byte - it explains everything." | use sparingly; must resolve |
+### 3. Enforce International ESL Clarity & Zero-Drift Sync
+Per [global-esl-clarity.md](./references/global-esl-clarity.md):
+- Anchor **what the tool/site does** cleanly before diving into isolated UI clicks.
+- Write clear global English (avoid US idioms like `"odds"`, `"underdogs"`, `"blind"`, `"no-brainer"`, stacked contractions in TTS, and untranslated jargon).
+- Lock exact pixel-to-voice digit parity (`Temperature 0.2` == `"zero point two"`, `6` == `"six"`, `99.75%`).
 
-Rules for every variant:
-- <= 12 words on screen, <= 125 characters with the keyword inside.
-- Spoken and shown: the first frame already carries the hook text; no logo, no "in this video", no intro.
-- Concrete noun + a promise the video keeps.
-
-### 3. Score before shooting
+### 4. Score & Audit Before Shooting
+Run all three gates (alongside `ig-human/detect.py`):
 ```bash
-python scripts/hook_lint.py --text "Your CPU has never seen a line of C." --keyword C --payoff "compiler pipeline"
-python scripts/hook_lint.py --file hooks.txt --json
+python scripts/hook_lint.py --text "<HOOK>" --keyword <KW> --payoff "<T1,T2>"
+python scripts/hookscore.py --hook "<HOOK>"
+python scripts/beats.py script.txt --target 45
 ```
-It checks length, cliches, keyword presence, specificity, question/number signals, and whether the payoff terms appear. Fix code errors and justify warnings.
+Run the Skip-Point audit ([story-loop.md](./references/story-loop.md)) and rewrite any `[WARMUP-FLUFF]`, `[LABEL-NOT-STAKE]`, `[DEAD-END-CLOSE]`, or `[PREDICTABLE]` line. Target `hook_lint >= 85` and `hookscore >= 65`.
 
-### 4. Test on cold audiences with Trial Reels
-- Same video body, same caption, same cover style - **only the first 3 seconds change** (and the hook text on the frame).
-- Publish both as Trial Reels; they go to non-followers only and show metrics after ~24h.
-- Compare **trial vs trial**, never trial vs normal Reel (trials almost always get less reach).
-- Wait 24–72h, need at least ~200 views per trial before judging.
-- Judge on: skip rate (3s), average watch time, sends, likes - not total views.
-- Winner → "Share to everyone". Loser's pattern goes into the ledger anyway.
-
-### 5. Log the result
-Append to the hook ledger (see `reel-analytics-loop`): date, video, variant text, intent, skip rate, avg watch time, sends, verdict. After 8–10 tests, keep the 2 intents that win for this audience.
-
-## Interpreting skip rate
-- < 40% 3-second view rate (i.e., most people skip) = weak hook `[Practitioner]`
-- > 80% = strong `[Practitioner]`
-These are heuristics - compare to your own rolling median.
-
-## Output format
-
-```markdown
-## Hook lab: <working title>
-- Payoff: <one sentence>
-- A (<intent>): "<hook>" - lint <score>/100
-- B (<intent>): "<hook>" - lint <score>/100
-- C (<intent>): "<hook>" - lint <score>/100
-- First-frame visual: <what is on screen at 0.0s>
-- Test plan: Trial Reels A vs B, judge at 72h on skip rate, avg watch time, sends
-```
-
-## Failure modes
-- **Hook promises a different video** - viewer stays 3s, leaves at 10s; watch time collapses.
-- **Clever but vague** ("The secret nobody tells you") - no topic keyword, no specificity.
-- **Three variants of one idea** - you learn nothing from the test.
-- **Changing hook + audio + caption at once** - the result is uninterpretable.
-- **Judging trials by total views** - trials are designed to get less reach.
-- **All-caps shouting or emoji spam** - reads as bait, hurts trust.
-- **Text-majority first frame** - Recommendation Guidelines demote majority-text Reels; keep text over a real visual.
+### 5. Test on Cold Audiences via Trial Reels
+Keep body/caption/cover constant; swap only Frame 0 (`0–3s`). Publish Trial A vs Trial B (`>= 200` views, `24–72h`), judge on **3s Skip Rate**, **Avg Watch Time**, and **Sends per Reach**, then log winners in `reel-analytics-loop`.

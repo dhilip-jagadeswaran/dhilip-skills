@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-VALID_RATES = {"+0%", "+1%", "+2%", "+3%", "+4%"}
+VALID_RATES = {"-6%", "-5%", "-4%", "-3%", "-2%", "-1%", "+0%", "+1%", "+2%", "+3%", "+4%"}
 
 
 def check_part(part_dir: Path) -> list[str]:
@@ -30,18 +30,18 @@ def check_part(part_dir: Path) -> list[str]:
         sid = sc.get("id", "?")
         rate = sc.get("rate")
         if rate is not None and rate not in VALID_RATES:
-            errors.append(f"{part_dir.name}/{sid}: invalid TTS rate {rate!r} (must be +0%..+4%)")
+            errors.append(f"{part_dir.name}/{sid}: invalid TTS rate {rate!r} (must be -6%..+4%)")
         gap = float(sc.get("gap_after", 0.0))
         if gap > 0.35:
             errors.append(f"{part_dir.name}/{sid}: gap_after={gap:.2f}s > 0.35s")
-        elif gap > 0.20:
+        elif gap > 0.25:
             punchline_gaps += 1
-        if sid in {"s1", "s1_hook"}:
+        if sid in {"s1", "s1_hook", "hook"}:
             dur = float(sc.get("scene_duration", sc.get("scene_end", 0) - sc.get("scene_start", 0)))
             if dur > 3.5:
                 errors.append(f"{part_dir.name}/{sid}: hook duration={dur:.2f}s > 3.5s limit")
     if punchline_gaps > 1:
-        errors.append(f"{part_dir.name}: {punchline_gaps} scenes exceed 0.20s gap (max 1 punchline pause)")
+        errors.append(f"{part_dir.name}: {punchline_gaps} scenes exceed 0.25s breath gap (max 1 punchline pause)")
 
     if html_path.exists():
         html = html_path.read_text(encoding="utf-8")
