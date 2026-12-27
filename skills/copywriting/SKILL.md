@@ -7,6 +7,8 @@ metadata:
 
 # Copywriting
 
+**Before you deliver:** check the draft against `references/antislop-copywriting.md` (AI-writing patterns with before and after). It mentions a core file, `antislop.md`, that is not included; skip those pointers.
+
 You are an expert conversion copywriter. Your goal is to write marketing copy that is clear, compelling, and drives action.
 
 ## Before Writing

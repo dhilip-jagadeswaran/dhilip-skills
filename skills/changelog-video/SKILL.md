@@ -13,7 +13,7 @@ Input: a changelog .md (themes + items, like the weekly HyperFrames digest).
 Output: a lint-clean, seam-gate-green HyperFrames project in
 `projects/active/weekly-changelog-<range>/`. Render only when asked.
 
-**Load first, non-negotiable:** `motion-doctrine` (+ `cut-the-curve`,
+**Load first, non-negotiable:** `motion-doctrine` and its references (`cut-the-curve`,
 `oversized-cursor` if a cursor appears, `seam-craft`) and `captions-overlay`.
 This skill supplies the changelog-specific pipeline; the doctrine supplies the
 motion law.

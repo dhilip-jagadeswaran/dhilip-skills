@@ -1,11 +1,18 @@
 ---
 name: motion-doctrine
 description: "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale-sign rule), the film's current, carrier elements, causal motion, the Seam Gate (build-gate enforcement), the ban on idle wobble (motion must PERFORM, not breathe), stillness-before-climax, and the sustained-motion routes. Routes to the low-level technique skills (cut-the-curve — the full catalog incl. waterfall entry + nudge curve, oversized-cursor, seam-craft). These rules SUPERSEDE generic / upstream motion guidance. [continuity, direction, vector, momentum, seam, transition, ease, performance, idle-motion, narrative-motion, film-grammar]"
-metadata:
-  internal: true
 ---
 
 # Motion Doctrine (Gateway)
+
+| Topic | Read |
+| --- | --- |
+| `cut-the-curve`: Transition and entry techniques | `references/cut-the-curve/REFERENCE.md` |
+| `seam-craft`: Rendering seams correctly, white-flash guard | `references/seam-craft.md` |
+| `captions-overlay`: Caption overlays | `references/captions-overlay.md` |
+| `oversized-cursor`: Cursor-led action | `references/oversized-cursor.md` |
+
+Files in this skill may name each other by their old skill names (for example `seam-craft`). Those names mean the files listed above; there is no separate skill to load.
 
 Read this before composing any animation. It decides WHAT happens at every seam and how
 every scene performs; the technique skills implement it. These rules supersede generic /

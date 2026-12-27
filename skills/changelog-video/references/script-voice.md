@@ -104,7 +104,7 @@ transcript) before the captions are trusted.
 
 ## Caption rail (rendering)
 
-Per `captions-overlay`, use a quiet overlay. One line,
+Per `captions-overlay` in `motion-doctrine`, use a quiet overlay. One line,
 bottom-center (top: 990px, height: 52px on 1080-square), TT Norms Pro 500 32px,
 ink .94, soft dark text-shadow, words fading in (0.12s) on their timestamps,
 phrase swaps as sets.

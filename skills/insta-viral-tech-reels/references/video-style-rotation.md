@@ -37,4 +37,4 @@ carousels). See project rotation history in [MASTER-VIDEO-STYLES.md](file:///c:/
 ## Production Stack Matrix
 - **HTML + Playwright + FFmpeg Batch Series:** Default for `S1–S7, S9` (word-accurate sync, cue-locked SFX, animated SVGs).
 - **HyperFrames (`S8` / remixes):** Studio timelines, charts, 3D (`1080×1920` override + `ffmpeg` color/loudness polish).
-- **Remotion (`remotion-elements`):** React compositions locked to `@thelinux.dev` stage & `BT.709` spec.
+- **Remotion (`remotion-best-practices`):** React compositions locked to `@thelinux.dev` stage & `BT.709` spec.
