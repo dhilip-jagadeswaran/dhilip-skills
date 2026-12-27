@@ -35,7 +35,7 @@ List what is in the repo without installing:
 npx skills add dhilip-jagadeswaran/dhilip-skills --list
 ```
 
-## Catalog (73 Skills)
+## Catalog (93 Skills)
 
 ### Instagram Reels, Virality & Content Strategy (`@thelinux.dev`)
 
@@ -62,6 +62,8 @@ npx skills add dhilip-jagadeswaran/dhilip-skills --list
 - `ig-repurpose` — turn one long asset into a week of Reels and carousels
 - `viral-tiktok-content` — TikTok FYP-shaped scripts, hooks, and completion-rate pacing
 - `viral-youtube-shorts` — YouTube Shorts retention hooks and Shorts-to-long-form routing
+- `youtube-stats` — pull YouTube Analytics views, watch time, retention, engaged views, and traffic sources
+- `thumbnail-design` — design mobile-legible, single-focal-point YouTube thumbnails paired with title A/B tests
 
 ### Storytelling, Long-Form & Conversion Copy
 
@@ -70,6 +72,10 @@ npx skills add dhilip-jagadeswaran/dhilip-skills --list
 - `email-hooks` — newsletter and outreach subject lines, preview text, and opening lines
 - `wireframe-writer` — narrative landing/sales page wireframe builder
 - `wireframe-reviewer` — structured landing/sales page critique across 5 conversion axes
+- `copywriting` — conversion copywriting for headlines, CTAs, promises, and feature framing
+- `antislop-copywriting` — anti-AI-slop prose rules for crisp headlines, CTAs, and human tone
+- `marketing-psychology` — behavioral mental models, curiosity gaps, anchoring, and ethical persuasion
+- `seo-audit` — technical SEO, on-page titles, indexing, and search visibility diagnostics
 
 ### Motion Graphics, Explainers & 3D (`Canvas` / `SVG` / `Three.js`)
 
@@ -89,6 +95,9 @@ npx skills add dhilip-jagadeswaran/dhilip-skills --list
 - `repo-launch-video` — build 15–30s launch/release videos directly from a repository's README, code, and CLI
 - `sound-effects` — cue-locked CC0 sound design, beat-grid checks, and -16/-14 LUFS loudness mastering
 - `talking-head-b-roll` — word-timed JavaScript canvas B-roll graphics and alpha overlays for talking-head footage
+- `synthetic-ui-demo` — rebuild app screens in static React and animate with scripted cursor and camera in Remotion
+- `video-design` — act-based palettes, type scales, layout rules, and contact-sheet critique for 16:9 and 9:16 video
+- `frontend-design` — distinctive, non-templated HTML/CSS visual design for code-rendered UI screens and cards
 - `threejs-fundamentals` — Three.js scene, camera, renderer, transforms, and WebGL/WebGPU setup
 - `threejs-geometry` — built-in shapes, 3D text, buffers, merging, instancing, and point clouds
 - `threejs-materials` — PBR, toon, unlit, blending, and WebGPU TSL node materials
@@ -102,9 +111,18 @@ npx skills add dhilip-jagadeswaran/dhilip-skills --list
 ### Video Production (`HyperFrames`, `Remotion` & `FFmpeg`)
 
 - `ffmpeg-video-editor` — trim, cut, transcode, normalize loudness, and assemble video/audio with FFmpeg
+- `ffmpeg-skill` — single-call local FFmpeg video/audio editor with built-in self-verification checks
+- `playwright-cli` — script repeatable browser actions, screenshots, and UI captures via CLI
+- `playwright-recording` — record browser interactions and app walkthrough videos for Remotion compositions
 - `hyperframes` — make and render HyperFrames HTML videos
 - `hyperframes-cli` — scaffold, preview, render, and recover HyperFrames projects
 - `hyperframes-registry` — install ready-made HyperFrames blocks
+- `motion-doctrine` — HyperFrames continuity law: vector-matched seams, carrier elements, and causal motion
+- `cut-the-curve` — velocity-matched HyperFrames seam transitions, waterfall entries, and nudge curves
+- `captions-overlay` — HyperFrames overlay caption doctrine (drop / rail / embed) without shifting stage layouts
+- `oversized-cursor` — oversized pointer eye-carrier choreography for HyperFrames UI scenes
+- `seam-craft` — render-correctness prerequisites and opaque ground rules for HyperFrames transitions
+- `changelog-video` — turn weekly changelog Markdown into a branded square video with mock-UI visuals
 - `media-use` — get music, images, voiceover, and other media for a HyperFrames video
 - `reverse-any-video` — rebuild a video as an editable HyperFrames project
 - `style-sampling` — make a new episode in a proven video style
@@ -120,6 +138,8 @@ npx skills add dhilip-jagadeswaran/dhilip-skills --list
 
 - `course-finder` — find courses and learning paths for a topic
 - `youtube-to-notes` — turn a YouTube video or playlist into study notes
+- `baoyu-youtube-transcript` — download YouTube video transcripts, chapters, subtitles, and cover images
+- `find-skills` — discover, evaluate, and install Agent Skills from skills.sh
 
 ### Resume & Career
 

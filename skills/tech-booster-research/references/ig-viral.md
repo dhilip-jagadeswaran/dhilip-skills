@@ -84,6 +84,13 @@ small enough to read.
 Median is the important one. Without it you are back to ranking by follower
 count, which is the thing this skill exists to stop.
 
+**Track Share-to-Like ratio (`shares / likes`) when visible:** On developer-utility
+accounts (`@akas.codes`, `24K` followers), Reels delivering immediate 1-command
+copy-paste value (`Antigravity in VS Code`: `630K` views, `11.4K` shares / `13.6K`
+likes = `0.84x`; `ngrok localhost`: `239K` views, `4,911` shares / `5,278` likes =
+`0.93x`) hit `0.70x–0.93x` shares-to-likes vs `~0.45x` on pure conceptual explainers.
+Anything `>= 0.65x` shares/likes is a high-velocity DM-share template worth prioritizing.
+
 **When Instagram will not show you enough:** the same hook grammar runs on
 YouTube Shorts, where view counts and transcripts are public and no login is
 involved. It is a legitimate second corpus, and the spoken hook is easier to

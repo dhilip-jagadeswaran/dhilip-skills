@@ -75,3 +75,12 @@ Make 2–3 covers per video (A: question, B: number, C: contrast). Change the co
 - Problem headline in normal sentence case ("Your PC can't find Linux"), not all caps.
 - One hero image, `@thelinux.dev` bottom left, `Comment "<KEYWORD>"` button bottom right.
 - All inside the 1:1 crop. Compare with the last 2 or 3 covers before showing it.
+
+## Dual-Icon + Tool & Friction-Killer Lockup (Dev-Utility Pattern, 183K–630K Outliers)
+
+Observed on `@akas.codes` (24K followers, 183K–630K views on dev-tool Reels):
+- **Top Icon Lockup:** Place 1–2 recognizable tool logos above the headline (`VS Code + Antigravity`, `VS Code + Cloudflare`, `GitHub`) for 0.2s pattern recognition.
+- **2-Line Headline + Friction-Killer Sub-line:**
+  - Line 1 (White bold): Concrete tool or action (`Share your localhost with ngrok`, `4 VS Code shortcuts`, `5 GitHub link tricks`).
+  - Line 2 (Accent pill/underline): Immediate friction-killer or spectrum qualifier (`one command, no deployment`, `free, without any deployment`, `change one word in the link`, `from the easiest to the hardest`, `for messy code`).
+- **Preview-Card Cover Variant:** Show the clean 3-card or 6-tile grid (or a 7-row command card with item #5 blurred as `?`) right inside `y: 420–1500` so the cover previews the exact artifact viewers get by watching or saving.
